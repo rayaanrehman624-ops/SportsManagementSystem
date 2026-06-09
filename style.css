@@ -1,0 +1,66 @@
+/* style.css */
+
+.root {
+    -fx-font-family: Arial;
+    -fx-background-color: #eef2f7;
+}
+
+.login-pane {
+    -fx-background-color:
+        linear-gradient(to bottom right, #0f172a, #2563eb);
+}
+
+.title {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.label {
+    -fx-text-fill: #111827;
+    -fx-font-size: 16px;
+}
+
+.text-field,
+.password-field {
+    -fx-pref-width: 300px;
+    -fx-pref-height: 42px;
+    -fx-font-size: 15px;
+    -fx-background-radius: 10;
+}
+
+.button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-pref-width: 250px;
+    -fx-pref-height: 42px;
+    -fx-background-radius: 10;
+}
+
+.button:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.side-menu {
+    -fx-background-color: #111827;
+    -fx-pref-width: 240px;
+}
+
+.top-bar {
+    -fx-background-color: #1e40af;
+}
+
+.dashboard-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.text-area {
+    -fx-font-size: 15px;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
